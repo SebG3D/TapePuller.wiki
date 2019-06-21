@@ -6,22 +6,48 @@ This assembly replaces the overhanging tape remover form the original design by 
 It was design in OpenSCAD and offers the option to be tailored to everyones specific needs.
 You could also just print the prepared versions.
 
+On word on the screw form mounting rotating parts:
+This assembly was designt to make moving parts run on the screw head not the actual threaded part of the screw.
+
 # BOM
 
 This depends on version but just to list some parts:
 
-- motor
+- **motor**
   - SG90
+    - needs to be turned into a constant rotation geard motor
+      (remove rotation limits and electronics)
     - requires M2 screws at least 6 mm long
   - N20:
     - requires M1.6x4 mm screws and N20 adapter to be printed
-- worm gear (mounted with a bearing 683 or on a screw head)
-- pinion 1 (mounted on 683, screw or metal pin)
-- pinion 2 (mounted on post or metal pin)
-- case (will be screwed to backside of the feeder assembly)
-
+- **worm gear**
+  - mounted with a bearing 683 + screw countersunk M3x8
+  - or mounted with a screw M3x8 and a shim
+- **pinion 1** (mounted on 683, screw or metal pin)
+- **pinion 2** (mounted on post or metal pin)
+- **case** (will be screwed to backside of the feeder assembly)
+  - countersunk screw to mount to feeder
+  - flat head M3x8 to close lid
+- **lever** for pinion 2, will come in two pieces
+  - assembled with M3x6
+  - tensioned with M3x16 and shim against case
+- **lid** to close case
 
 # How to chooser your version
+
+## Lowest cost
+- SG90 as a drive flat head Din 912 M3x6 and shim 0,5 mm thick
+- worm gear mounted on 
+- pinion 1 mounted  with flat head Din 912 M3x6
+- pinion 2 mounted on post
+
+## Highest reliability
+- N20 as a drive
+- worm gear mounted on bearing 683 + countersunk M3x8
+- pinion 1 mounted on bearing 683 + countersunk M3x8
+- pinion 2 mounted on pin
+
+or choose with available parts in mind
 
 # How to start customizing
 
