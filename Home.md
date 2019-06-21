@@ -1,5 +1,3 @@
-Welcome to the TapePuller wiki!
-
 # Overview
 
 This assembly replaces the overhanging tape remover form the original design by using a hobby servo motor (SG90) or geared motor (N20) and a worm drive.
@@ -8,6 +6,8 @@ You could also just print the prepared versions.
 
 On word on screws for mounting rotating parts:
 This assembly was designt to make moving parts run on the screw head not the actual threaded part of the screw.
+
+![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/pictures/tape_puller_n20_2.PNG)
 
 # BOM
 
