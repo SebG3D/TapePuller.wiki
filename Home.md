@@ -74,6 +74,8 @@ You may want to do this to fit some very specific use cases or trim the 3D model
 Espeecially the Tab "Debug/View" will help you with that
 3. Customize to your heart's content and give some feedback if you think others may benefit
 
+![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/pictures/Customizer_1.png)
+
 # Assembly
 1. prepare case: mount case to feeder body
 2. prepare motor: 
@@ -88,3 +90,6 @@ Espeecially the Tab "Debug/View" will help you with that
 6. assemble lever
 7. mount lever to case
 8. close assembly with lid
+
+
+![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/pictures/2019-04-13_First_Test.jpg)
