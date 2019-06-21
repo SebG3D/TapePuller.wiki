@@ -6,7 +6,7 @@ This assembly replaces the overhanging tape remover form the original design by 
 It was design in OpenSCAD and offers the option to be tailored to everyones specific needs.
 You could also just print the prepared versions.
 
-On word on the screw form mounting rotating parts:
+On word on screws for mounting rotating parts:
 This assembly was designt to make moving parts run on the screw head not the actual threaded part of the screw.
 
 # BOM
@@ -36,7 +36,7 @@ This depends on version but just to list some parts:
 # How to chooser your version
 
 ## Lowest cost
-- SG90 as a drive flat head Din 912 M3x6 and shim 0,5 mm thick
+- SG90 as a drive flat head Din 912 M3x6 and shim 0.5 mm thick
 - worm gear mounted on 
 - pinion 1 mounted  with flat head Din 912 M3x6
 - pinion 2 mounted on post
@@ -49,6 +49,22 @@ This depends on version but just to list some parts:
 
 or choose with available parts in mind
 
+# 3D printing
+
+I designed the parts to use specific layerheights for nice fits and teight tolerances.
+First layer height needs to be the same as layer height or multiples of layer height (eg. for 0.125 mm use 0.25 mm for first layer).
+
+- case and lever
+  - layer height:    0.25 mm (or 0.125 for the looks)
+  - extrusion width: 0.45 mm
+- worm gear
+  - layer height:    0.125 mm (or 0.0625 for lowes friction)
+  - extrusion width: 0.45 mm
+- pinion 1 and 2
+  - layer height:    0.125 mm (these dont need 0.0625)
+  - extrusion width: 0.45 mm
+  - use **raft** to avoid elefant foot effect or a perfectly calibrated first layer
+
 # How to start customizing
 
 You may want to do this to fit some very specific use cases or trim the 3D model to your 3D printer.
@@ -58,4 +74,17 @@ You may want to do this to fit some very specific use cases or trim the 3D model
 Espeecially the Tab "Debug/View" will help you with that
 3. Customize to your heart's content and give some feedback if you think others may benefit
 
-## Assembly
+# Assembly
+1. prepare case: mount case to feeder body
+2. prepare motor: 
+   - for N20 mount motor to N20 adapter with M1.6 screws
+3. prepare worm gear: 
+   - for worm gear mounted on bearing:
+     - mount bearing to worm gear with countersunk screw
+     - attach worm gear on motor
+   - for worm gear mounted on screw: mount worm gear with Din 912 M3x8 and shim to case
+4. mount motor to case
+5. mount pinion 1
+6. assemble lever
+7. mount lever to case
+8. close assembly with lid
