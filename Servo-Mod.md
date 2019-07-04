@@ -1,5 +1,11 @@
 This page descripes the changes made to the SG90/MG90 servor to turn it into a geard motor.
 
+We wont need the PCB inside the servo anymore.
+
+The cable will be kept and cut down to 2 leads.
+
+This enablse us to connect the servo directly to the 0816 feeder PCB
+
 ## 1. Remove screws
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_1.jpg)
 ## 2. Pull PCB out carefully
@@ -15,23 +21,27 @@ This page descripes the changes made to the SG90/MG90 servor to turn it into a g
 ## 7. Remove gearset 2 with potentiometer
 this is not easy, dont break any plastic parts
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_7.jpg)
-## 8. Remove gearset 2 with potentiometer
+## 8. Bend up metal palte to endable free rotation
+also cut of black plastic limiter
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_8.jpg)
-## 9. Remove gearset 2 with potentiometer
+## 9. Reassemble gearset 2 with potentiometer
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_9.jpg)
-## 10. Remove gearset 2 with potentiometer
+## 10. Reassemble gearset 1
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_10.jpg)
-## 11. Remove gearset 2 with potentiometer
+## 11. Put bearing in gear cover
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_11.jpg)
-## 12. Remove gearset 2 with potentiometer
+## 12. Grease gears while u can
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_12.jpg)
-## 13. Remove gearset 2 with potentiometer
+## 13. solder 10 Ohm Resistor and cable to motor
+This is not strictly nesecarry but limits current in case of motor stall
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_13.jpg)
-## 14. Remove gearset 2 with potentiometer
+## 14. cut thrird pin from calbe (we wont need it)
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_14.jpg)
-## 15. Remove gearset 2 with potentiometer
+## 15. Put motor back in case
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_15.jpg)
-## 16. Remove gearset 2 with potentiometer
+## 16. Resistor needs to be bent in place of PCB
+ohterwise lid wont close
+Make sure the gear assembly turns nice and smooth
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_16.jpg)
-## 17. Remove gearset 2 with potentiometer
+## 17. Cose servo with screws
 ![alt text](https://raw.githubusercontent.com/SebG3D/TapePuller/master/docs/servo/servo_mod/servo_mod_17.jpg)
