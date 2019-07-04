@@ -17,9 +17,12 @@ This depends on version but just to list some parts:
   - SG90
     - needs to be turned into a constant rotation geard motor
       (remove rotation limits and electronics)
+    - see [Servo Mod](https://github.com/SebG3D/TapePuller/wiki/Servo-Mod)
     - requires M2 screws at least 6 mm long
   - N20:
     - requires M1.6x4 mm screws and N20 adapter to be printed
+    - 300 rpm version is standard and should work
+    - (200 rpm and 150 rpm can be selected in customizer but are not tested)
 - **worm gear**
   - mounted with a bearing 683 + screw countersunk M3x8
   - or mounted with a screw M3x8 and a shim
@@ -37,7 +40,7 @@ This depends on version but just to list some parts:
 
 ## Lowest cost
 - SG90 as a drive flat head Din 912 M3x6 and shim 0.5 mm thick
-- worm gear mounted on 
+- worm gear mounted on screw and shim
 - pinion 1 mounted  with flat head Din 912 M3x6
 - pinion 2 mounted on post
 
